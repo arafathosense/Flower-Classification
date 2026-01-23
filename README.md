@@ -37,7 +37,6 @@ This system takes an image of a flower as input and predicts its class (flower c
 | Visualization    | Matplotlib, Seaborn           |
 | Model Evaluation | Scikit-learn                  |
 
-
 ## 🖼 Dataset
 
 The dataset consists of labeled flower images organized into class folders. Each folder represents one flower category.
